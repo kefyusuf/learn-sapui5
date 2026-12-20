@@ -36,6 +36,11 @@
     "globals": "17.14.0",
     "typescript-eslint": "8.73.0"
   },
+  "overrides": {
+    "@sap-ux/fe-mockserver-core": {
+      "qs": "~6.16.1"
+    }
+  },
   "allowScripts": {
     "ui5-tooling-transpile@3.13.1": true
   }
